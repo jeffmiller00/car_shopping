@@ -71,7 +71,7 @@ GEM
       mutex_m
       nkf
       rack (>= 2.0, < 4)
-    jwt (2.10.2)
+    jwt (2.10.3)
       base64
     logger (1.7.0)
     memoist (0.16.2)
